@@ -1,2 +1,1 @@
-# lanjin-exercise
-LAN JIN Exercise Prescription PRO 3.6
+Upload all files in this ZIP to the same GitHub Pages folder. Open HTTPS URL. Android Chrome: Install app. iOS Safari: Share > Add to Home Screen. Offline after successful initial cache. Educational calculator, not clinical prescription.

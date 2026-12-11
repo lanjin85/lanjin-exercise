@@ -1,0 +1,1 @@
+{"name": "LAN JIN Exercise Prescription PRO 3.6", "short_name": "LAN JIN PRO", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#edf3f5", "theme_color": "#102c38", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}], "id": "./index.html"}
